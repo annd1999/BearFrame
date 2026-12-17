@@ -19,7 +19,8 @@ public sealed class UpdateManifest
 
 public static class AppUpdate
 {
-    public static string FeedUrl = "";
+    public static string FeedUrl =
+        "https://raw.githubusercontent.com/annd1999/BearFrame/main/update.json";
     public static string CurrentVersion { get { return
         Assembly.GetExecutingAssembly().GetName().Version.ToString(3); } }
 

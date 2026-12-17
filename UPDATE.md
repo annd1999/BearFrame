@@ -1,6 +1,6 @@
 # 桌面端更新发布
 
-“设置 → 其他 → 软件更新”读取 HTTPS 更新清单。发布仓库确定后，将清单的固定 URL 写入 `pc-manager/src/AppUpdate.cs` 的 `FeedUrl`，或在可执行文件旁放置 `update-feed.txt`（内容为清单 URL）。
+“设置 → 其他 → 软件更新”读取本仓库 `main/update.json` 的 HTTPS 更新清单。也可以在可执行文件旁放置 `update-feed.txt` 指向其他清单 URL。
 
 清单格式：
 
