@@ -14,3 +14,4 @@ wifi-flash.log
 manager-flash.log
 pc-manager/tests/*.exe
 pc-manager/*.exe
+BearFrame-*.exe
