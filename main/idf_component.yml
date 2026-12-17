@@ -1,0 +1,19 @@
+dependencies:
+  idf:
+    version: '>=6.1.0'
+  espressif/esp_tinyusb:
+    version: "^2.0.1~1"
+  espressif/libpng:
+    version: "^1.6.59"
+  espressif/esp_new_jpeg:
+    version: "^1.0.0"
+  espressif/libjpeg-turbo:
+    version: "^3.2.0"
+  espressif/esp_wifi_remote:
+    version: ">=0.10,<2.0"
+  espressif/esp_hosted:
+    version: "=2.12.9"
+  espressif/esp_codec_dev:
+    version: "^1.6.2"
+  espressif/esp_audio_codec:
+    version: "^2.7.0"

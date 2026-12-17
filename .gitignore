@@ -1,0 +1,16 @@
+# ESP-IDF build outputs
+build/
+managed_components/
+sdkconfig.old
+
+# local editor / tooling
+.vscode/
+.idea/
+*.swp
+.DS_Store
+.opencode/
+tools/__pycache__/
+wifi-flash.log
+manager-flash.log
+pc-manager/tests/*.exe
+pc-manager/*.exe
